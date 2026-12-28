@@ -1,0 +1,1187 @@
+{
+  "meta": {
+    "title": "Eidryth — World Bible & Codex / Lore",
+    "game": "Eidryth",
+    "studio": "Toadstool Studios",
+    "source": "Notion: Eidryth — World Bible and its lore child pages (01–04), 13 — Effect Lexicon & Status Rules, 20 — Essence & Overcharge, and the Lore Codex database",
+    "exported_at": "2026-12-29T08:59:15+10:00",
+    "intended_use": "GoDaddy Airo Codex & Lore Explorer (/eidryth/codex) on toadstoolstudios.dev",
+    "total_sections": 8,
+    "section_ids": [
+      "world-overview",
+      "creation-myth-and-the-unbinding",
+      "historical-timeline-and-foundations-story",
+      "geography-and-realms",
+      "essence-magic-death-and-realm-ascension",
+      "essence-and-overcharge",
+      "glossary-keywords",
+      "lore-codex"
+    ],
+    "lore_codex_entries": 48,
+    "glossary_keywords": 22,
+    "canon_note": "New narrative material in the World Bible is proposed canon until founder approval. canon_status marks each section.",
+    "exclusions": "Internal development notes, milestone checklists, implementation/CI status, private Notion and GitHub links, art-direction production notes, and working expansion ideas were left out."
+  },
+  "sections": [
+    {
+      "id": "world-overview",
+      "title": "The World of Eidryth",
+      "canon_status": "proposed",
+      "canon_status_note": "New narrative material is proposed canon until founder approval.",
+      "content": [
+        {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ancient civilisations, divine entities, fallen kingdoms and rival factions. Six powers contest the fractured world through Champions, Essence and Realm Ascension. The game’s existing factions, names and gameplay remain the baseline; new story material must fit them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creation-myth-and-the-unbinding",
+      "title": "Creation Myth & the Broken Covenant",
+      "canon_status": "proposed",
+      "canon_status_note": "Status: Proposed canon v0.1 — for founder review",
+      "content": [
+        {
+          "heading": "The world of Eidryth",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Eidryth is the name of the world and of the underlying bond that once kept every living thing, every memory, every place and every possibility connected. The oldest surviving translation calls it “the debt of existence.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before matter took shape, the First Silence held all possibilities without distinction. Six immense divine intelligences emerged as the First Witnesses. They were not creators who ruled separate kingdoms; each embodied a necessary act: preservation, release, growth, expenditure, understanding and concealment. Together they established the Covenant of Six, a law that required every change to have a cost."
+            },
+            {
+              "type": "paragraph",
+              "text": "Mountains rose, oceans gathered, forests spread and mortal civilisations developed around veins of Essence, the substance through which the Covenant made change possible. The Witnesses rarely intervened directly. Mortal people disagreed about whether they were gods, natural laws given names, or the first beings to discover those laws."
+            }
+          ]
+        },
+        {
+          "heading": "The Quiet Crown",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In the Age of Concord, the city of Vael Tor brought the six arts together. Its rulers created the Quiet Crown, a vast ring of conduits intended to free mortals from the cost of magic. Its promise was simple: heal without losing anything, create without consuming, remember without forgetting, live without dying."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Crown worked for one breath. Then the world could no longer reconcile its debts. Cities failed to die when they should have; living forests began consuming abandoned generations; fire burned without fuel, and events vanished from memory. Vael Tor fractured into six contested territories surrounding the central wound."
+            },
+            {
+              "type": "paragraph",
+              "text": "The catastrophe became known as the Unbinding. No reliable record identifies who activated the Crown. Every faction preserves a different accusation."
+            }
+          ]
+        },
+        {
+          "heading": "The present conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Centuries later, fractures called Breachways open unpredictably. The six factions compete for surviving conduits and the right to determine the laws of a rebuilt world. Each claims the world cannot survive under the others’ philosophy. Each is partly right."
+            },
+            {
+              "type": "paragraph",
+              "text": "Champions may enter ancient Confluence Arenas to contest a border, a relic, a bargain or a passage through a Breachway. The arenas bind their participants to ritual constraints. This supplies a narrative basis for card battles without claiming that every casual match is a historical event."
+            }
+          ]
+        },
+        {
+          "heading": "The central mystery",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Why did the Quiet Crown recognise six keys but require a seventh empty place? Some scholars believe it was intended for mortal consent, others for a lost power. This is an unresolved story hook, not confirmation of a seventh faction."
+            }
+          ]
+        },
+        {
+          "heading": "Canon principles",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "No faction is wholly good or wholly evil.",
+                "Magic always demands a cost, even when the cost is displaced or concealed.",
+                "Death and rebirth have differing meanings across cultures.",
+                "Keep the precise nature of the First Witnesses ambiguous.",
+                "The player is not required to accept any one faction’s version of history."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical-timeline-and-foundations-story",
+      "title": "Historical Timeline & the Foundations Story",
+      "canon_status": "proposed",
+      "canon_status_note": "Status: Proposed canon v0.1. Dates use AU (After Unbinding); dates before the catastrophe are approximate and contested.",
+      "content": [
+        {
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Era",
+                "Event",
+                "Consequence"
+              ],
+              "rows": [
+                [
+                  "First Silence",
+                  "The First Witnesses establish the Covenant",
+                  "Essence becomes the medium of change"
+                ],
+                [
+                  "Age of Seeds",
+                  "Mortals discover local Essence veins",
+                  "Settlements build traditions around the six arts"
+                ],
+                [
+                  "Age of Roads",
+                  "Six cultures establish trade and scholarship",
+                  "Relics and shared languages proliferate"
+                ],
+                [
+                  "Age of Concord",
+                  "Vael Tor becomes a centre of sixfold study",
+                  "The Quiet Crown project begins"
+                ],
+                [
+                  "0 AU",
+                  "The Unbinding",
+                  "Vael Tor falls; physical and metaphysical boundaries fracture"
+                ],
+                [
+                  "1–80 AU",
+                  "The Long Ash",
+                  "Famine, migrations and emergency alliances"
+                ],
+                [
+                  "81–170 AU",
+                  "The Six Banners",
+                  "Survivors consolidate into the modern factions"
+                ],
+                [
+                  "171–260 AU",
+                  "The Wars of Passage",
+                  "Breachways become strategic territory"
+                ],
+                [
+                  "261–313 AU",
+                  "The Lantern Truce",
+                  "Tenuous ritual contests replace some open warfare"
+                ],
+                [
+                  "314 AU",
+                  "Foundations",
+                  "A sequence of Breachways opens beneath the ruined capital"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Foundations — opening narrative",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A Sun Standard extinguishes in a sealed chapel. In the Hollow, a grave speaks the name of a child not yet born. A Wildborn root penetrates a wall that has stood for centuries. Astral instruments discover a repeating gap in their readings. The Covenant finds a heatless flame. The Veil receives a message signed by a dead courier."
+            },
+            {
+              "type": "paragraph",
+              "text": "All six incidents point toward the same unexplored chamber beneath Vael Tor."
+            },
+            {
+              "type": "paragraph",
+              "text": "Act I — A Last Lantern: the Radiant Warden escorts refugees through a disputed passage. The Grave Sovereign claims the dead beneath it are part of an older obligation."
+            },
+            {
+              "type": "paragraph",
+              "text": "Act II — The Price of Passage: Wildborn and Covenant agents compete for the substance that feeds the breach, while the Astral Seer and Veil Master disagree over what the surviving records should reveal."
+            },
+            {
+              "type": "paragraph",
+              "text": "Act III — Six at the Threshold: the six Champions reach different conclusions about the chamber. A Confluence contest decides access, but a discovery suggests the chamber is responding to their motives, not simply their strength."
+            },
+            {
+              "type": "paragraph",
+              "text": "Final reveal: the chamber is unoccupied; its conduits answer to an unnamed absence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-and-realms",
+      "title": "Geography & Realms",
+      "canon_status": "proposed",
+      "canon_status_note": "Status: Proposed canon v0.1. Geographic relationships are conceptual, not a final map.",
+      "content": [
+        {
+          "heading": "The Confluence Basin",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The ruins of Vael Tor occupy a central basin ringed by fractured territories. A physical journey can cross several landscapes, but Breachways occasionally shortcut distance or lead into unstable pockets of reality."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Territory",
+                "Faction influence",
+                "Principal location"
+              ],
+              "rows": [
+                [
+                  "Auric March",
+                  "Ashen Dominion",
+                  "Lastlight Citadel, rebuilt below a ruined fortress"
+                ],
+                [
+                  "Ossuary Reach",
+                  "The Hollow",
+                  "Nhal Ossuary, a city layered with recorded dead"
+                ],
+                [
+                  "Thornwake",
+                  "Wildborn",
+                  "Rootdeep, a living settlement carried by enormous roots"
+                ],
+                [
+                  "Furnace Scar",
+                  "Infernal Covenant",
+                  "Varkesh Crucible, a forge-city around a geothermal wound"
+                ],
+                [
+                  "Lattice Coast",
+                  "Astral Order",
+                  "Meridian Spire, observatory above a tidal rift"
+                ],
+                [
+                  "Duskfold",
+                  "The Veil",
+                  "Sable Crossing, a market concealed by changing routes"
+                ],
+                [
+                  "Confluence Basin",
+                  "Contested and neutral",
+                  "Vael Tor, the Quiet Crown ruins"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Travel and everyday life",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Breachways make journeys lucrative and dangerous; guides, refugee communities and barter towns exist outside faction authority. Essence is neither unlimited nor equally accessible. Local livelihoods include cultivation, relic repair, memory keeping, smithing, courier work and healing. Ordinary people do not all serve the faction controlling their territory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence-magic-death-and-realm-ascension",
+      "title": "Essence, Magic, Death & Realm Ascension",
+      "canon_status": "proposed",
+      "canon_status_note": "Status: Proposed narrative explanation; gameplay remains defined by GitHub rules.",
+      "content": [
+        {
+          "blocks": [
+            {
+              "type": "note",
+              "text": "Phase 6.0 lore alignment: the approved resource system uses independent Essence crystals and Overcharge, borrowing power now at the cost of future recovery. The old conduit-growth abstraction below is historical gameplay; the Covenant's debt theme remains valid. See 20 — Essence & Overcharge (Phase 6.0) for future gameplay rules. No implementation yet."
+            }
+          ]
+        },
+        {
+          "heading": "Essence",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Essence is potential transferred from one state of reality to another. The Covenant requires a corresponding debt, usually paid through time, fatigue, fuel, materials or memory. Expenditure is not inherently immoral; hiding who bears the cost is the source of many conflicts."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Art",
+                "Governing question",
+                "Typical price"
+              ],
+              "rows": [
+                [
+                  "Radiance",
+                  "What must endure?",
+                  "Burden accepted by a protector"
+                ],
+                [
+                  "Remembrance",
+                  "What may be released?",
+                  "Memory, a name or a funeral obligation"
+                ],
+                [
+                  "Vitality",
+                  "What should grow?",
+                  "Possibilities consumed by living growth"
+                ],
+                [
+                  "Combustion",
+                  "What must change now?",
+                  "Fuel or a future obligation"
+                ],
+                [
+                  "Insight",
+                  "What can be understood?",
+                  "Time, attention or certainty"
+                ],
+                [
+                  "Concealment",
+                  "What must remain unseen?",
+                  "Trust or a discarded identity"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A Champion draws Essence through a conduit. The opening limits of a match represent a conduit gradually aligning; standard 1–12 resource growth is a gameplay abstraction, not a literal universal law outside the arena."
+            }
+          ]
+        },
+        {
+          "heading": "Summons and cards",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Cards in the player-facing game represent creatures, allies, techniques, relics or momentary actions. In the fiction a summoned ally may arrive physically, through a conduit, or as an oath-bound projection. Do not imply all creatures are magically enslaved. Relics anchor continuing effects; reactions are rehearsed responses to a breach in an opponent’s plan."
+            }
+          ]
+        },
+        {
+          "heading": "Death and memory",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Death ends a living body’s claim to its Essence. A memory can remain as an echo. The Hollow may bind consenting echoes into temporary forms; coercive binding exists and is contested. The Ashen seek to preserve the living but cannot simply erase death. Reanimation and resurrection are distinct in story and must only be promised as gameplay when implemented."
+            }
+          ]
+        },
+        {
+          "heading": "Realm Ascension",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ascension occurs when a Champion’s repeated choices align with a local conduit so strongly that the world briefly acknowledges their philosophy. Their visual identity becomes amplified, often at the cost of certainty or restraint."
+            },
+            {
+              "type": "paragraph",
+              "text": "Each existing Champion has a provisional aligned condition: restoration, allied death, growth, damage, spell resolution or disruption. Full transformation remains a future gameplay feature. Ascension is not divinity, immortality or a guaranteed victory."
+            }
+          ]
+        },
+        {
+          "heading": "Narrative limits",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No magic solves all problems for free. Keep causal consequences consistent across factions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence-and-overcharge",
+      "title": "Essence & Overcharge",
+      "canon_status": "approved_design_direction",
+      "canon_status_note": "Approved Phase 6.0 design direction — 26 December 2026. This is the next implementation specification, not a claim that Phase 6.0 has been coded or shipped.",
+      "content": [
+        {
+          "heading": "Locked design",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "One mixed 60-card main deck including Essence cards; Champion separate. No required Essence ratio. Deck-building mistakes and resource variance are intentional; 22–26 Essence is only a suggested starting range.",
+                "Essence is a collectible, double-faced card type, independently deployed into a dedicated Essence zone, never attached to the Champion or occupying creature slots. One deploy per personal turn unless explicitly overridden. Ordinary deployment has no Essence cost.",
+                "Ready Essence can be tapped as a cost to supply its printed amount; tapped cards refresh at the start of their controller's next personal turn. Newly deployed Essence may be used immediately. Untapped cards remain available during opposing turns for legal reactions.",
+                "No automatic dice generation, baseline reservoir or universal Unbinding in the new mode. Dice, storing Essence, sacrificing or banishing can remain explicit card effects. Existing dice/Unbinding/Reservoir effects must be audited and migrated deliberately, not silently converted.",
+                "Ordinary generated but unspent Essence expires when the current player's turn ends; explicit storage overrides. Ready cards are not generated Essence; don't count them twice. Payment may be direct and atomic in digital play.",
+                "Creature full-round stat reset remains separate: end of both players' turns, ordinary temporary damage/stat changes reset; explicit lasting effects persist. Champion damage does not reset. Default creature blocking, spell arrow targeting and combat presentation remain unchanged."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Overcharge — signature mechanic",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A ready, eligible Essence may instead be Overcharged for its printed output (default normal 1, Overcharge 2). It generates extra now at the cost of future availability. Overcharge is optional, not automatic, and never permitted on a tapped or recovering source. A provisional balance cap of one Overcharge per personal turn is recommended; Phase 6.0 first-pass rule permits it on the active player's own turn only, with reaction-window Overcharge an explicit future rules decision. Printed overrides must state timing and consequences."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "State",
+                "Physical representation",
+                "Availability"
+              ],
+              "rows": [
+                [
+                  "Ready",
+                  "Normal face upright",
+                  "Can pay or Overcharge"
+                ],
+                [
+                  "Tapped",
+                  "Normal face sideways",
+                  "Refreshes at next owner-turn start"
+                ],
+                [
+                  "Overcharged",
+                  "Reverse face sideways",
+                  "Skips next scheduled refresh"
+                ],
+                [
+                  "Recovering",
+                  "Reverse face upright",
+                  "Unusable until following owner-turn start"
+                ],
+                [
+                  "Ready again",
+                  "Flip to normal face upright",
+                  "Available again"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Example: Overcharge on own turn 4 to generate 2; on owner-turn 5 rotate reverse upright but generate nothing; on owner-turn 6 flip back ready. No reroll or new instance. The same identity, counters, ownership, attachments and applicable effects persist; no deployment or death trigger from a flip. Explicit reset/refresh effects must not bypass recovery unless expressly stated. Leaving play resets temporary state; hidden zones show the common card back."
+            }
+          ]
+        },
+        {
+          "heading": "Initial Essence set — balance candidates",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "All use generic Essence unless a printed rule explicitly restricts its spend. These first-pass card labels, rarity and effects are candidates for simulation and balance review, not approved final numerical card content. Avoid straight upgrades to Pure Essence. Every card has Normal and Overcharged artwork and flavour; same name, faction, rarity and collector number on both faces."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Card",
+                "Faction",
+                "Proposed rarity",
+                "Normal/conditional identity",
+                "Overcharge candidate"
+              ],
+              "rows": [
+                [
+                  "Pure Essence",
+                  "Universal",
+                  "Common",
+                  "1 Essence",
+                  "2; standard recovery"
+                ],
+                [
+                  "Sanctified Essence",
+                  "Ashen Dominion",
+                  "Uncommon",
+                  "1; protective/restorative theme",
+                  "2; restore 1 Champion Vitality, balance trade-off needed"
+                ],
+                [
+                  "Soul Essence",
+                  "The Hollow",
+                  "Uncommon",
+                  "1; optional sacrifice for additional 1 once per turn",
+                  "2; standard recovery"
+                ],
+                [
+                  "Verdant Essence",
+                  "Wildborn",
+                  "Uncommon",
+                  "1; third creature deployed on own turn refreshes a normally tapped copy once, not a recovering copy",
+                  "2; standard recovery"
+                ],
+                [
+                  "Ember Essence",
+                  "Infernal Covenant",
+                  "Uncommon",
+                  "1",
+                  "3; lose 1 Champion Vitality; standard recovery"
+                ],
+                [
+                  "Celestial Essence",
+                  "Astral Order",
+                  "Uncommon",
+                  "1; store up to 1 unspent Essence at turn end once per turn",
+                  "2; standard recovery"
+                ],
+                [
+                  "Phantom Essence",
+                  "The Veil",
+                  "Uncommon",
+                  "1; 2 only for eligible reaction payment on opposing turn",
+                  "2; standard recovery"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Review rarity, copy limits (Pure Essence likely exempt from ordinary copy cap), faction deck restrictions, exact trigger order, whether Overcharge is permitted in reaction windows, resource pool caps, first-player draw/mulligan rules, and combinations with storage/refresh/sacrifice before final content lock. No hard ratio constraint. Starter decks should begin near 24 Essence with distribution by curve, then tune using AI and human playtests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-keywords",
+      "title": "Glossary & Keywords",
+      "canon_status": "proposed",
+      "canon_status_note": "Simple naming convention approved; specific labels remain working proposals. Mechanics not deployed.",
+      "keywords": [
+        {
+          "name": "Swiftstart",
+          "class": "Trait",
+          "definition": "May attack on the turn it enters play. Existing Haste behaviour candidate display rename.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Siphon",
+          "class": "Trait",
+          "definition": "When this creature deals actual damage, restore that amount to its controller's Champion, up to max health. Existing Lifesteal candidate rename; verify scope.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Mend",
+          "class": "Buff",
+          "definition": "At start of affected creature's controller's turn, restore up to X health. Remove after 2 such triggers; refresh duration, replace with higher X rather than stacking.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Spellstop",
+          "class": "Buff",
+          "definition": "Negate the next hostile targeted spell or ability that would affect this creature; consume on negation; no stacking. Does not negate combat damage or untargeted effects.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Weaken",
+          "class": "Debuff",
+          "definition": "Attack is reduced by X, minimum 0, until the end of affected creature's controller's next turn. Highest X applies; refresh duration.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Scorch",
+          "class": "Debuff",
+          "definition": "At start of affected creature's controller's turn, deal X damage; remove after 2 triggers. Highest X applies; refresh duration.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Bind",
+          "class": "Debuff",
+          "definition": "Cannot declare attacks on its next personal turn; remove at end of that turn. No stacking; still may block.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Suppress",
+          "class": "Debuff",
+          "definition": "Suppress printed abilities and innate traits through the end of the affected creature's controller's next turn. Does not remove existing damage/stat modifiers. Not the same as permanent legacy Silence; new effect.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Diebend",
+          "class": "Ritual action",
+          "definition": "Increase one raw die face by 1 (max 6) before ritual finalisation. One application per resolving ability; safety cap applies.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Reclaim",
+          "class": "Trait",
+          "definition": "When controller successfully Unbinds, gain X additional Essence. Resolves once per source per Unbinding; cap applies.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Borrow",
+          "class": "Ritual contract",
+          "definition": "Gain X now; reduce the next own ritual's generated Essence by X, minimum zero, then clear debt. Draft; balance and timing tests needed.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Sidecall",
+          "class": "Entry trigger",
+          "definition": "When this card enters play, create N copies of explicitly named token in empty allied creature slots. See token standard.",
+          "status": "working proposal"
+        },
+        {
+          "name": "Strengthen",
+          "class": null,
+          "definition": "Increase attack power (replaces Bolster, a Magic mechanic).",
+          "status": "future proposal"
+        },
+        {
+          "name": "Toughen",
+          "class": null,
+          "definition": "Increase maximum health (replaces Fortify, a Magic keyword).",
+          "status": "future proposal"
+        },
+        {
+          "name": "Fracture",
+          "class": null,
+          "definition": "Reduce maximum health.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Cleanse",
+          "class": null,
+          "definition": "Remove negative effects.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Dispel",
+          "class": null,
+          "definition": "Remove positive effects.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Transform",
+          "class": null,
+          "definition": "Change a creature after a condition (plain-language action; Awaken is a Magic keyword).",
+          "status": "future proposal"
+        },
+        {
+          "name": "Link",
+          "class": null,
+          "definition": "Connect creatures to share an effect.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Decay",
+          "class": null,
+          "definition": "Gradually reduce maximum health.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Reflect",
+          "class": null,
+          "definition": "Return a portion of incoming damage.",
+          "status": "future proposal"
+        },
+        {
+          "name": "Disrupt",
+          "class": null,
+          "definition": "Interfere with an opponent's Essence Ritual.",
+          "status": "future proposal"
+        }
+      ],
+      "content": []
+    },
+    {
+      "id": "lore-codex",
+      "title": "Lore Codex",
+      "canon_status": "proposed",
+      "canon_status_note": "Searchable draft canon registry. Approve entries before they become published story content.",
+      "entries": [
+        {
+          "name": "Breachways",
+          "lore_id": "eid.concept.breachways",
+          "type": "Concept",
+          "faction": "Neutral / shared",
+          "summary": "Fractures in reality allowing unstable passages and contested access.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Common Road Speech",
+          "lore_id": "eid.concept.road-speech",
+          "type": "Concept",
+          "faction": "Neutral / shared",
+          "summary": "A shared trade register used by couriers, merchants and guides.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Essence",
+          "lore_id": "eid.concept.essence",
+          "type": "Concept",
+          "faction": "Neutral / shared",
+          "summary": "Potential transferred through the Covenant of Six; every change demands a price.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Realm Ascension",
+          "lore_id": "eid.concept.ascension",
+          "type": "Concept",
+          "faction": "Neutral / shared",
+          "summary": "Local conduit aligns with a Champion’s repeated choices; full transformation remains provisional in gameplay.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Borrowed Harvest",
+          "lore_id": "eid.custom.borrowed-harvest",
+          "type": "Concept",
+          "faction": "Wildborn",
+          "summary": "Neighbours share excess grove produce in exchange for seeds or labour.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Closed Door",
+          "lore_id": "eid.custom.closed-door",
+          "type": "Concept",
+          "faction": "The Veil",
+          "summary": "A guide carries a traveller's story only as far as consent permits.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Last Name",
+          "lore_id": "eid.custom.last-name",
+          "type": "Concept",
+          "faction": "The Hollow",
+          "summary": "Families recount one imperfect memory before recording a deceased person's name.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Open Lantern",
+          "lore_id": "eid.custom.open-lantern",
+          "type": "Concept",
+          "faction": "Ashen Dominion",
+          "summary": "A voluntary hospitality custom symbolising the right to ask for shelter.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Shared Table",
+          "lore_id": "eid.custom.shared-table",
+          "type": "Concept",
+          "faction": "Neutral / shared",
+          "summary": "A voluntary meal-sharing tradition for travellers before negotiating a dangerous passage.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Unanswered Question",
+          "lore_id": "eid.custom.unanswered-question",
+          "type": "Concept",
+          "faction": "Astral Order",
+          "summary": "Apprentice observers leave one unresolved question in their first field journal.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Witnessed Spark",
+          "lore_id": "eid.custom.witnessed-spark",
+          "type": "Concept",
+          "faction": "Infernal Covenant",
+          "summary": "New furnace contracts are read publicly before a neutral witness.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Foundations — opening of the chamber",
+          "lore_id": "eid.event.foundations_chamber",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "In 314 AU, six anomalies draw the Champions towards Vael Tor.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Bridge of Two Debts",
+          "lore_id": "eid.event.bridge-two-debts",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "184 AU — Disputed Dominion and Hollow crossing repair during the Wars of Passage.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Lantern Truce",
+          "lore_id": "eid.event.lantern_truce",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "Tenuous settlement establishing ritual contests in place of some open war.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Six Empty Chairs",
+          "lore_id": "eid.event.six-empty-chairs",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "261 AU — Empty chairs represent displaced civilians during Lantern Truce negotiations.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Tideglass Dispute",
+          "lore_id": "eid.event.tideglass-dispute",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "307 AU — Dispute over disclosure and independent verification of a breach warning.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Unbinding",
+          "lore_id": "eid.event.unbinding",
+          "type": "Historical event",
+          "faction": "Neutral / shared",
+          "summary": "Catastrophe in 0 AU when the Quiet Crown broke the world's law of exchange.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Chainmarket",
+          "lore_id": "eid.place.chainmarket",
+          "type": "Place",
+          "faction": "Infernal Covenant",
+          "summary": "Furnace Scar market dedicated to trades, tools and witnessed bargains.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Lastlight Citadel",
+          "lore_id": "eid.place.lastlight_citadel",
+          "type": "Place",
+          "faction": "Ashen Dominion",
+          "summary": "Refuge-built settlement below the Dominion’s fallen fortress.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Meridian Spire",
+          "lore_id": "eid.place.meridian_spire",
+          "type": "Place",
+          "faction": "Astral Order",
+          "summary": "Astral observatory over a tidal breach on the Lattice Coast.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Namewell",
+          "lore_id": "eid.place.namewell",
+          "type": "Place",
+          "faction": "The Hollow",
+          "summary": "Memorial district of Ossuary Reach, known for its funeral ledgers.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Nhal Ossuary",
+          "lore_id": "eid.place.nhal_ossuary",
+          "type": "Place",
+          "faction": "The Hollow",
+          "summary": "Layered city of names, funerary records and unsettled echoes.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Rootdeep",
+          "lore_id": "eid.place.rootdeep",
+          "type": "Place",
+          "faction": "Wildborn",
+          "summary": "Living settlement connected to the immense roots of Thornwake.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Sable Crossing",
+          "lore_id": "eid.place.sable_crossing",
+          "type": "Place",
+          "faction": "The Veil",
+          "summary": "Hidden Duskfold market with shifting routes.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Unmarked Steps",
+          "lore_id": "eid.place.unmarked-steps",
+          "type": "Place",
+          "faction": "The Veil",
+          "summary": "A Duskfold meeting district for guides, translators and confidential message services.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Walking Orchard",
+          "lore_id": "eid.place.walking-orchard",
+          "type": "Place",
+          "faction": "Wildborn",
+          "summary": "A seasonal settlement that follows a moving network of fruit-bearing roots in Thornwake.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Tideglass Quay",
+          "lore_id": "eid.place.tideglass-quay",
+          "type": "Place",
+          "faction": "Astral Order",
+          "summary": "Lattice Coast harbour of chartmakers, tide gauges and instrument repairers.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Vael Tor",
+          "lore_id": "eid.place.vael_tor",
+          "type": "Place",
+          "faction": "Neutral / shared",
+          "summary": "Ruined capital at the Confluence Basin, birthplace of the Quiet Crown.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Varkesh Crucible",
+          "lore_id": "eid.place.varkesh_crucible",
+          "type": "Place",
+          "faction": "Infernal Covenant",
+          "summary": "Forge city built around a geothermal wound in the Furnace Scar.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Wayfarer's Ring",
+          "lore_id": "eid.place.wayfarers-ring",
+          "type": "Place",
+          "faction": "Neutral / shared",
+          "summary": "A neutral refuge of salvaged buildings, shared kitchens and road guides in the Confluence Basin.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Wickstairs",
+          "lore_id": "eid.place.wickstairs",
+          "type": "Place",
+          "faction": "Ashen Dominion",
+          "summary": "Lampmakers and caravan repairers cluster around the stairways beneath Lastlight Citadel.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Ashen Dominion",
+          "lore_id": "eid.faction.ashen_dominion",
+          "type": "Faction",
+          "faction": "Ashen Dominion",
+          "summary": "A sanctuary-building state balancing protection with freedom.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Astral Order",
+          "lore_id": "eid.faction.astral_order",
+          "type": "Faction",
+          "faction": "Astral Order",
+          "summary": "Observers and scholars seeking knowledge without false certainty.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Infernal Covenant",
+          "lore_id": "eid.faction.infernal_covenant",
+          "type": "Faction",
+          "faction": "Infernal Covenant",
+          "summary": "Pact makers and builders who demand that costs be disclosed.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Hollow",
+          "lore_id": "eid.faction.hollow",
+          "type": "Faction",
+          "faction": "The Hollow",
+          "summary": "Memory keepers concerned with endings, consent and obligations.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "The Veil",
+          "lore_id": "eid.faction.veil",
+          "type": "Faction",
+          "faction": "The Veil",
+          "summary": "A network of guides and witnesses defending the right to disappear.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Wildborn",
+          "lore_id": "eid.faction.wildborn",
+          "type": "Faction",
+          "faction": "Wildborn",
+          "summary": "Seasonal communities adapting to living landscapes and reciprocal growth.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Astral Seer",
+          "lore_id": "eid.champion.astral_seer",
+          "type": "Champion",
+          "faction": "Astral Order",
+          "summary": "Surveyor investigating a missing interval in all Quiet Crown records.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.astral_seer"
+        },
+        {
+          "name": "Cinder Tyrant",
+          "lore_id": "eid.champion.cinder_tyrant",
+          "type": "Champion",
+          "faction": "Infernal Covenant",
+          "summary": "Former forge labourer who assumed a district’s debts after burning its contracts.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.cinder_tyrant"
+        },
+        {
+          "name": "Grave Sovereign",
+          "lore_id": "eid.champion.grave_sovereign",
+          "type": "Champion",
+          "faction": "The Hollow",
+          "summary": "Keeper of the dead who surrendered their own remembered past to free trapped echoes.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.grave_sovereign"
+        },
+        {
+          "name": "Radiant Warden",
+          "lore_id": "eid.champion.radiant_warden",
+          "type": "Champion",
+          "faction": "Ashen Dominion",
+          "summary": "Last lantern-bearer; shelters refugees and struggles with protection becoming control.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.radiant_warden"
+        },
+        {
+          "name": "Veil Master",
+          "lore_id": "eid.champion.veil_master",
+          "type": "Champion",
+          "faction": "The Veil",
+          "summary": "Courier with an erased identity, torn between revealing truth and protecting witnesses.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.veil_master"
+        },
+        {
+          "name": "Wild Heart",
+          "lore_id": "eid.champion.wild_heart",
+          "type": "Champion",
+          "faction": "Wildborn",
+          "summary": "Pathfinder bound to a living graft; balances adaptation and preserving home.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.champion.wild_heart"
+        },
+        {
+          "name": "Citadel Banner",
+          "lore_id": "eid.relic.citadel_banner",
+          "type": "Relic",
+          "faction": "Ashen Dominion",
+          "summary": "A relic committing a Chapter to a protected position.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.relic.citadel_banner"
+        },
+        {
+          "name": "Covenant Brand",
+          "lore_id": "eid.relic.covenant_brand",
+          "type": "Relic",
+          "faction": "Infernal Covenant",
+          "summary": "A standing pact made tangible as a relic.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.relic.covenant_brand"
+        },
+        {
+          "name": "Living Root",
+          "lore_id": "eid.relic.living_root",
+          "type": "Relic",
+          "faction": "Wildborn",
+          "summary": "Portable offshoot of Rootdeep, carrying a reciprocal bond.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.relic.living_root"
+        },
+        {
+          "name": "Quiet Crown",
+          "lore_id": "eid.relic.quiet_crown",
+          "type": "Relic",
+          "faction": "Neutral / shared",
+          "summary": "Ancient conduit ring intended to remove magic's cost. Its seventh empty place is unresolved.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": null
+        },
+        {
+          "name": "Sun Standard",
+          "lore_id": "eid.relic.sun_standard",
+          "type": "Relic",
+          "faction": "Ashen Dominion",
+          "summary": "A relic coordinating sanctuary and the Lantern Chapters.",
+          "canon": "Draft",
+          "canon_status": "proposed",
+          "card_id": "fnd.relic.sun_standard"
+        }
+      ],
+      "counts_by_type": {
+        "Concept": 11,
+        "Historical event": 6,
+        "Place": 14,
+        "Faction": 6,
+        "Champion": 6,
+        "Relic": 5
+      },
+      "content": []
+    }
+  ]
+}
