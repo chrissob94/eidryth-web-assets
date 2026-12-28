@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "title": "Eidryth — Factions",
+    "game": "Eidryth",
+    "studio": "Toadstool Studios",
+    "source": "Notion pages 05–10 under Eidryth — World Bible, plus Faction entries in the Lore Codex",
+    "exported_at": "2026-12-29T08:59:15+10:00",
+    "intended_use": "GoDaddy Airo Codex & Lore Explorer (/eidryth/codex) faction entries and faction display on toadstoolstudios.dev",
+    "total_factions": 6,
+    "canon_note": "The World Bible states that new narrative material is proposed canon until the founder approves it. All six faction lore pages are marked 'Proposed canon' in Notion.",
+    "portrait_note": "portrait_file refers to the 512x1024 faction portrait PNGs uploaded to the Notion page 'Faction Portraits'. Web versions are available through portraitUrl and portraitPath (512x1024 WebP).",
+    "field_notes": {
+      "identity_theme": "From the 'Existing faction identity' line on each faction page.",
+      "lore_summary": "Opening lore paragraph(s) of the faction page, verbatim.",
+      "codex_summary": "One-line summary from the faction's Lore Codex entry.",
+      "sections": "Full faction page content in order, split by heading, for complete rendering."
+    },
+    "cdn_base_url": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main",
+    "branding": {
+      "logo": {
+        "url": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/branding/eidryth_logo_transparent.webp",
+        "path": "branding/eidryth_logo_transparent.webp",
+        "pngUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/branding/eidryth_logo_transparent.png",
+        "pngPath": "branding/eidryth_logo_transparent.png",
+        "width": 1024,
+        "height": 1024
+      }
+    }
+  },
+  "factions": [
+    {
+      "name": "Ashen Dominion",
+      "slug": "ashen-dominion",
+      "motto": "Let the burden be mine.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "protection, restoration and armour; gold, ivory, radiant light",
+      "playstyle_mechanics": "protection, restoration and armour; gold, ivory, radiant light",
+      "title": "The oath that holds",
+      "lore_summary": "The Dominion grew from refugee escorts and chapel healers after the Unbinding. Its founders swore to carry one another's burdens until dawn. The oath hardened into a state whose military and priesthood organise around the Lantern Chapters. Home: Auric March; seat: Lastlight Citadel. The fallen original citadel still stands above the rebuilt town, a memorial and disputed relic site. The Dominion protects caravans, maintains hospitals and conserves endangered archives. Its danger is protection becoming compulsory: leaders may deny vulnerable people agency in the name of safety.",
+      "codex_summary": "A sanctuary-building state balancing protection with freedom.",
+      "lore_id": "eid.faction.ashen_dominion",
+      "home": {
+        "territory": "Auric March",
+        "seat": "Lastlight Citadel"
+      },
+      "champion": {
+        "champion_title": "The Radiant Warden",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion title belongs, in this draft, to Ser Avel Ren, the last lantern-bearer of the fallen citadel. They inherited the duty to shelter a population whose previous rulers fled. Their defining conflict is whether an oath can protect the living without becoming their prison."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: weathered ivory armour, gold repair seams, a lantern affixed to the shield, warm light with visible fatigue. Ascension concept: the lantern’s light forms an open cathedral of protective arcs, not an automatic victory."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Lantern Chapters run shelters and military patrols. The Mercy Houses train medics. The Banner Council preserves emergency laws that are difficult to repeal. Some members oppose treating outsiders as wards of the Dominion."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Hollow dispute the Dominion's doctrine of proper death. Wildborn communities cooperate on healing and refugee passage, but reject permanent territorial control. The Covenant sees preservation as fear of change."
+        }
+      ],
+      "card_connections": [
+        "Sunlit Squire, Chapel Guard, Sanctuary Knight, Dawn Cavalier, Radiant Paladin: ranks and specialised escort orders of the Lantern Chapters.",
+        "Oathbound Medic: Mercy House field healer.",
+        "Sacred Mend, Blessing of Light, Aegis Ward, Bastion Oath: protective arts that transfer risk or stabilise an injured body.",
+        "Sun Standard, Citadel Banner: relics used to coordinate sanctuary and commit a Chapter to a protected position."
+      ],
+      "portrait_file": "ashen_dominion_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "The oath that holds",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The Dominion grew from refugee escorts and chapel healers after the Unbinding. Its founders swore to carry one another's burdens until dawn. The oath hardened into a state whose military and priesthood organise around the Lantern Chapters."
+            },
+            {
+              "type": "paragraph",
+              "text": "Home: Auric March; seat: Lastlight Citadel. The fallen original citadel still stands above the rebuilt town, a memorial and disputed relic site."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Let the burden be mine.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Dominion protects caravans, maintains hospitals and conserves endangered archives. Its danger is protection becoming compulsory: leaders may deny vulnerable people agency in the name of safety."
+            }
+          ]
+        },
+        {
+          "heading": "The Radiant Warden",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion title belongs, in this draft, to Ser Avel Ren, the last lantern-bearer of the fallen citadel. They inherited the duty to shelter a population whose previous rulers fled. Their defining conflict is whether an oath can protect the living without becoming their prison."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: weathered ivory armour, gold repair seams, a lantern affixed to the shield, warm light with visible fatigue. Ascension concept: the lantern’s light forms an open cathedral of protective arcs, not an automatic victory."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Lantern Chapters run shelters and military patrols. The Mercy Houses train medics. The Banner Council preserves emergency laws that are difficult to repeal. Some members oppose treating outsiders as wards of the Dominion."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Hollow dispute the Dominion's doctrine of proper death. Wildborn communities cooperate on healing and refugee passage, but reject permanent territorial control. The Covenant sees preservation as fear of change."
+            }
+          ]
+        },
+        {
+          "heading": "Existing card connections",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Sunlit Squire, Chapel Guard, Sanctuary Knight, Dawn Cavalier, Radiant Paladin: ranks and specialised escort orders of the Lantern Chapters.",
+                "Oathbound Medic: Mercy House field healer.",
+                "Sacred Mend, Blessing of Light, Aegis Ward, Bastion Oath: protective arts that transfer risk or stabilise an injured body.",
+                "Sun Standard, Citadel Banner: relics used to coordinate sanctuary and commit a Chapter to a protected position."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/ashen-dominion.webp",
+      "portraitPath": "factions/ashen-dominion.webp"
+    },
+    {
+      "name": "The Hollow",
+      "slug": "the-hollow",
+      "motto": "Nothing owed is forgotten.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "death, sacrifice, reanimation themes; violet, black, spectral energy",
+      "playstyle_mechanics": "death, sacrifice, reanimation themes; violet, black, spectral energy",
+      "title": "The dignity of endings",
+      "lore_summary": "The Hollow emerged from undertakers and survivors who discovered that the Unbinding had trapped countless dead in repeating memories. They constructed the Nhal Ossuary to record each name and settle the obligations between living and dead. They maintain memorials, investigate erased histories and accept that endings sustain future life. Their deepest fracture concerns consent: some insist a soul's obligation cannot survive death without permission; others claim every body and memory belongs to the community.",
+      "codex_summary": "Memory keepers concerned with endings, consent and obligations.",
+      "lore_id": "eid.faction.hollow",
+      "home": null,
+      "champion": {
+        "champion_title": "The Grave Sovereign",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion title belongs, in this draft, to Ithren Voss, a keeper who exchanged their own remembered past to free a procession of trapped echoes. They now wear a crown of empty nameplates. Their fear is that a society built on remembering will forget the price paid by the nameless."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: dark funeral regalia, carved bone-like ornaments, violet script, spectral witnesses. Ascension idea: surrendered echoes form a temporary court around the Sovereign."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Namescribes record obligations. Grave Choirs accompany funerals and maintain echoes. Sepulchral Custodians guard sealed chambers; illicit brokers trade identities and coerced remnants."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Dominion objects to some binding rites. The Covenant is a pragmatic ally in contested ruins but disagrees about whether sacrificed Essence can be reclaimed. Veil agents sometimes shelter people seeking to escape inherited obligations."
+        }
+      ],
+      "card_connections": [
+        "Bone Thrall and Bone Servant: animated vessels; their distinction is battlefield role rather than personhood.",
+        "Grave Chanter, Crypt Caller, Tomb Warden: ritual singers, summoners and custodians.",
+        "Restless Shade: a memory that could not settle.",
+        "Grave Reaper, Soul Reaper: disputed practitioners who harvest unclaimed Essence; consent is a key story tension.",
+        "Marrow Hound, Deathless Colossus: guardian constructs fashioned from recorded remains.",
+        "Soul Burst, Blood Offering, Bone Choir, Grave Bind: dangerous and ritualised transfers of Essence."
+      ],
+      "portrait_file": "the_hollow_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "The dignity of endings",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The Hollow emerged from undertakers and survivors who discovered that the Unbinding had trapped countless dead in repeating memories. They constructed the Nhal Ossuary to record each name and settle the obligations between living and dead."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Nothing owed is forgotten.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "They maintain memorials, investigate erased histories and accept that endings sustain future life. Their deepest fracture concerns consent: some insist a soul's obligation cannot survive death without permission; others claim every body and memory belongs to the community."
+            }
+          ]
+        },
+        {
+          "heading": "The Grave Sovereign",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion title belongs, in this draft, to Ithren Voss, a keeper who exchanged their own remembered past to free a procession of trapped echoes. They now wear a crown of empty nameplates. Their fear is that a society built on remembering will forget the price paid by the nameless."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: dark funeral regalia, carved bone-like ornaments, violet script, spectral witnesses. Ascension idea: surrendered echoes form a temporary court around the Sovereign."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Namescribes record obligations. Grave Choirs accompany funerals and maintain echoes. Sepulchral Custodians guard sealed chambers; illicit brokers trade identities and coerced remnants."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Dominion objects to some binding rites. The Covenant is a pragmatic ally in contested ruins but disagrees about whether sacrificed Essence can be reclaimed. Veil agents sometimes shelter people seeking to escape inherited obligations."
+            }
+          ]
+        },
+        {
+          "heading": "Existing card connections",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Bone Thrall and Bone Servant: animated vessels; their distinction is battlefield role rather than personhood.",
+                "Grave Chanter, Crypt Caller, Tomb Warden: ritual singers, summoners and custodians.",
+                "Restless Shade: a memory that could not settle.",
+                "Grave Reaper, Soul Reaper: disputed practitioners who harvest unclaimed Essence; consent is a key story tension.",
+                "Marrow Hound, Deathless Colossus: guardian constructs fashioned from recorded remains.",
+                "Soul Burst, Blood Offering, Bone Choir, Grave Bind: dangerous and ritualised transfers of Essence."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/the-hollow.webp",
+      "portraitPath": "factions/the-hollow.webp"
+    },
+    {
+      "name": "Wildborn",
+      "slug": "wildborn",
+      "motto": "Make room for what comes next.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "growth, primal power, creatures and renewal; emerald and organic forms",
+      "playstyle_mechanics": "growth, primal power, creatures and renewal; emerald and organic forms",
+      "title": "To grow is to choose",
+      "lore_summary": "After the Unbinding, forest systems developed impossible growth cycles. The first Wildborn learned to negotiate with them rather than conquer them. Thornwake is not a kingdom in the usual sense: it is a network of people, animal companions and living places held together by seasonal agreements. The Wildborn offer food, medicine and ecological restoration. Their danger is assuming adaptation justifies every loss; unchecked growth can destroy settlements and erase cultural memory.",
+      "codex_summary": "Seasonal communities adapting to living landscapes and reciprocal growth.",
+      "lore_id": "eid.faction.wildborn",
+      "home": null,
+      "champion": {
+        "champion_title": "The Wild Heart",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion is proposed as Tala of Rootdeep, a pathfinder who accepted a living graft when a Breachway swallowed their community. They can sense a place’s competing needs but cannot satisfy them all. Their conflict is whether a home should remain recognisable or transform to survive."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: layered bark-like armour, green seed light, worn human-crafted tools, asymmetrical living branches. Ascension idea: the graft blooms into a protective canopy."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Grove Circles govern by season, rather than bloodline. Rootkeepers monitor living conduits. Packs form cross-species bonds founded on reciprocity. Some frontier groups would let Thornwake reclaim every road."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Dominion supplies healers in exchange for safe passage. The Covenant’s controlled fires can renew soil, but its industrial extraction is contested. The Astral Order studies root networks with mixed success."
+        }
+      ],
+      "card_connections": [
+        "Thorn Cub and Briar Wolf: young and mature companions adapted to moving thorn corridors.",
+        "Grove Tender: healer maintaining reciprocal relationships with the living land.",
+        "Oakheart Bear and Ancient Stag: guardians associated with seasonal migration.",
+        "Nourish, Wild Growth, Verdant Renewal, Pack Instinct: transfers of vitality or coordinated defence.",
+        "Living Root: a portable offshoot of the Rootdeep network."
+      ],
+      "portrait_file": "wildborn_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "To grow is to choose",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "After the Unbinding, forest systems developed impossible growth cycles. The first Wildborn learned to negotiate with them rather than conquer them. Thornwake is not a kingdom in the usual sense: it is a network of people, animal companions and living places held together by seasonal agreements."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Make room for what comes next.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Wildborn offer food, medicine and ecological restoration. Their danger is assuming adaptation justifies every loss; unchecked growth can destroy settlements and erase cultural memory."
+            }
+          ]
+        },
+        {
+          "heading": "The Wild Heart",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion is proposed as Tala of Rootdeep, a pathfinder who accepted a living graft when a Breachway swallowed their community. They can sense a place’s competing needs but cannot satisfy them all. Their conflict is whether a home should remain recognisable or transform to survive."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: layered bark-like armour, green seed light, worn human-crafted tools, asymmetrical living branches. Ascension idea: the graft blooms into a protective canopy."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Grove Circles govern by season, rather than bloodline. Rootkeepers monitor living conduits. Packs form cross-species bonds founded on reciprocity. Some frontier groups would let Thornwake reclaim every road."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Dominion supplies healers in exchange for safe passage. The Covenant’s controlled fires can renew soil, but its industrial extraction is contested. The Astral Order studies root networks with mixed success."
+            }
+          ]
+        },
+        {
+          "heading": "Existing cards",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Thorn Cub and Briar Wolf: young and mature companions adapted to moving thorn corridors.",
+                "Grove Tender: healer maintaining reciprocal relationships with the living land.",
+                "Oakheart Bear and Ancient Stag: guardians associated with seasonal migration.",
+                "Nourish, Wild Growth, Verdant Renewal, Pack Instinct: transfers of vitality or coordinated defence.",
+                "Living Root: a portable offshoot of the Rootdeep network."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/wildborn.webp",
+      "portraitPath": "factions/wildborn.webp"
+    },
+    {
+      "name": "Infernal Covenant",
+      "slug": "infernal-covenant",
+      "motto": "Name the price. Strike the spark.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "damage, aggression and dangerous sacrifice; crimson, molten orange, obsidian",
+      "playstyle_mechanics": "damage, aggression and dangerous sacrifice; crimson, molten orange, obsidian",
+      "title": "Nothing changes without a price",
+      "lore_summary": "The Covenant was established in refugee districts around the Furnace Scar. Forge engineers discovered how to extract immense Essence by writing the cost of a change into an enforceable pact. Their doctrine opposes inherited authority: any mortal should be able to bargain for power, but must understand the obligation. Their industry builds bridges, tools and refugee shelters. Their danger is allowing desperation to make a technically voluntary bargain exploitative.",
+      "codex_summary": "Pact makers and builders who demand that costs be disclosed.",
+      "lore_id": "eid.faction.infernal_covenant",
+      "home": null,
+      "champion": {
+        "champion_title": "The Cinder Tyrant",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion title is proposed to belong to Kharvek, the Debt-Breaker, a former forge labourer who burned the contracts binding an entire district and took their outstanding debts upon themself. They rule the Crucible by personal bargains, unsure whether their revolution has merely made them a new creditor."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: scarred obsidian plate, molten seams, broken chains and contractual markings. Ascension idea: a network of molten obligations ignites beneath the Champion."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Pact Courts adjudicate obligations. Cinder Adepts maintain furnaces. Free Sparks reject permanent contracts. The Covenant’s infernal entities are beings attracted to concentrated expenditure, not necessarily subjects of a single devil."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Hollow understand sacrifice, but dislike irrevocable destruction. Wildborn contest forge expansion. The Dominion condemns pact abuses while relying on Covenant-made equipment."
+        }
+      ],
+      "card_connections": [
+        "Magma Imp, Hellfire Spark: small manifestations of forge energy.",
+        "Cinder Adept: trained pact practitioner.",
+        "Brimstone Brute, Ash Drake: powerful heat-adapted creatures, not uniformly evil.",
+        "Ember Bolt, Ember Lash, Molten Brand, Pact Flame: direct expenditure and contractual reprisal.",
+        "Covenant Brand: a standing pact made tangible as a relic."
+      ],
+      "portrait_file": "infernal_covenant_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "Nothing changes without a price",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The Covenant was established in refugee districts around the Furnace Scar. Forge engineers discovered how to extract immense Essence by writing the cost of a change into an enforceable pact. Their doctrine opposes inherited authority: any mortal should be able to bargain for power, but must understand the obligation."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Name the price. Strike the spark.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Their industry builds bridges, tools and refugee shelters. Their danger is allowing desperation to make a technically voluntary bargain exploitative."
+            }
+          ]
+        },
+        {
+          "heading": "The Cinder Tyrant",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion title is proposed to belong to Kharvek, the Debt-Breaker, a former forge labourer who burned the contracts binding an entire district and took their outstanding debts upon themself. They rule the Crucible by personal bargains, unsure whether their revolution has merely made them a new creditor."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: scarred obsidian plate, molten seams, broken chains and contractual markings. Ascension idea: a network of molten obligations ignites beneath the Champion."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pact Courts adjudicate obligations. Cinder Adepts maintain furnaces. Free Sparks reject permanent contracts. The Covenant’s infernal entities are beings attracted to concentrated expenditure, not necessarily subjects of a single devil."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Hollow understand sacrifice, but dislike irrevocable destruction. Wildborn contest forge expansion. The Dominion condemns pact abuses while relying on Covenant-made equipment."
+            }
+          ]
+        },
+        {
+          "heading": "Existing cards",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Magma Imp, Hellfire Spark: small manifestations of forge energy.",
+                "Cinder Adept: trained pact practitioner.",
+                "Brimstone Brute, Ash Drake: powerful heat-adapted creatures, not uniformly evil.",
+                "Ember Bolt, Ember Lash, Molten Brand, Pact Flame: direct expenditure and contractual reprisal.",
+                "Covenant Brand: a standing pact made tangible as a relic."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/infernal-covenant.webp",
+      "portraitPath": "factions/infernal-covenant.webp"
+    },
+    {
+      "name": "Astral Order",
+      "slug": "astral-order",
+      "motto": "Test what the stars do not tell you.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "cosmic spellcraft, knowledge and control; sapphire, silver",
+      "playstyle_mechanics": "cosmic spellcraft, knowledge and control; sapphire, silver",
+      "title": "The limits of certainty",
+      "lore_summary": "The Astral Order descends from Vael Tor’s instrument makers and recordkeepers. After the Unbinding, they rebuilt their observatories along the Lattice Coast and measured how Essence moved through fractured reality. The Order predicts Breachway openings, verifies historical claims and trains scholars. Its danger is treating people as evidence, or concentrating knowledge in institutions that decide who deserves access.",
+      "codex_summary": "Observers and scholars seeking knowledge without false certainty.",
+      "lore_id": "eid.faction.astral_order",
+      "home": null,
+      "champion": {
+        "champion_title": "The Astral Seer",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion is proposed as Seyra Venn, a former surveyor who discovered an impossible missing interval in every surviving recording of the Quiet Crown. They refuse to publish a conclusion they cannot verify, even while allies demand an answer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: sapphire robes under light metal, a mobile ring instrument, silver celestial marks. Ascension idea: an illuminated star lattice briefly aligns around the Seer."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Meridian Colleges train researchers. Archive Keepers certify records. Independent Observers challenge the colleges’ monopoly. Some forbidden investigators pursue perfect prediction, which may reproduce the Crown’s original mistake."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Veil disputes the right to publish secrets. The Dominion protects libraries but resists investigations of sacred testimony. Wildborn partners share ecological observations."
+        }
+      ],
+      "card_connections": [
+        "Rune Acolyte: student using an inscribed observational practice.",
+        "Arcane Insight: a glimpse of hidden patterns in the surrounding conduit."
+      ],
+      "portrait_file": "astral_order_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "The limits of certainty",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The Astral Order descends from Vael Tor’s instrument makers and recordkeepers. After the Unbinding, they rebuilt their observatories along the Lattice Coast and measured how Essence moved through fractured reality."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Test what the stars do not tell you.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Order predicts Breachway openings, verifies historical claims and trains scholars. Its danger is treating people as evidence, or concentrating knowledge in institutions that decide who deserves access."
+            }
+          ]
+        },
+        {
+          "heading": "The Astral Seer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion is proposed as Seyra Venn, a former surveyor who discovered an impossible missing interval in every surviving recording of the Quiet Crown. They refuse to publish a conclusion they cannot verify, even while allies demand an answer."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: sapphire robes under light metal, a mobile ring instrument, silver celestial marks. Ascension idea: an illuminated star lattice briefly aligns around the Seer."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meridian Colleges train researchers. Archive Keepers certify records. Independent Observers challenge the colleges’ monopoly. Some forbidden investigators pursue perfect prediction, which may reproduce the Crown’s original mistake."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Veil disputes the right to publish secrets. The Dominion protects libraries but resists investigations of sacred testimony. Wildborn partners share ecological observations."
+            }
+          ]
+        },
+        {
+          "heading": "Existing cards",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Rune Acolyte: student using an inscribed observational practice.",
+                "Arcane Insight: a glimpse of hidden patterns in the surrounding conduit."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/astral-order.webp",
+      "portraitPath": "factions/astral-order.webp"
+    },
+    {
+      "name": "The Veil",
+      "slug": "the-veil",
+      "motto": "Not all truths belong to all people.",
+      "motto_canon_status": "proposed",
+      "canon_status": "proposed",
+      "canon_status_note": "Proposed canon",
+      "identity_theme": "secrecy, stealth, disruption; charcoal and dark teal",
+      "playstyle_mechanics": "secrecy, stealth, disruption; charcoal and dark teal",
+      "title": "The right to disappear",
+      "lore_summary": "The Veil began as hidden routes for people escaping faction obligations. Its couriers discovered that the Unbinding had created places which resisted being recorded consistently. They formed an informal network around Sable Crossing, a market whose public entrance changes with the tides. They protect witnesses, conceal refugees, carry messages and expose abuses selectively. Their danger is that secrecy can shield manipulation and exploitation just as easily as vulnerable people.",
+      "codex_summary": "A network of guides and witnesses defending the right to disappear.",
+      "lore_id": "eid.faction.veil",
+      "home": null,
+      "champion": {
+        "champion_title": "The Veil Master",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The existing Champion is proposed as the Grey Witness, also known by the disputed personal name Neris Vale. Their original identity has been deliberately erased from public records. They must decide when exposing a truth is worth the danger to those it protects."
+          },
+          {
+            "type": "paragraph",
+            "text": "Visual identity: charcoal travelling layers, teal glass, a half-mask with no faction insignia, practical concealed tools. Ascension idea: multiple misleading silhouettes resolve into one deliberate presence."
+          }
+        ]
+      },
+      "society_and_conflict": [
+        {
+          "type": "paragraph",
+          "text": "Crossing Guides escort travellers. The Unnamed keep confidential records and verify consent. The Lanternless are radical cells seeking to erase every imposed debt, even at the cost of history."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Astral Order sees concealment as a threat to shared understanding. The Veil has helped Dominion refugees and Hollow defectors. Covenant oath brokers frequently seek its courier services while distrusting anonymous parties."
+        }
+      ],
+      "card_connections": [
+        "Veil Stalker: a route guardian trained to move beyond observation until action is required.",
+        "Veil Snare: a concealed defensive mark that responds to an intruder’s arrival."
+      ],
+      "portrait_file": "the_veil_512x1024.png",
+      "portrait_size": "512x1024",
+      "sections": [
+        {
+          "heading": "The right to disappear",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The Veil began as hidden routes for people escaping faction obligations. Its couriers discovered that the Unbinding had created places which resisted being recorded consistently. They formed an informal network around Sable Crossing, a market whose public entrance changes with the tides."
+            },
+            {
+              "type": "paragraph",
+              "text": "Motto: “Not all truths belong to all people.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "They protect witnesses, conceal refugees, carry messages and expose abuses selectively. Their danger is that secrecy can shield manipulation and exploitation just as easily as vulnerable people."
+            }
+          ]
+        },
+        {
+          "heading": "The Veil Master",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The existing Champion is proposed as the Grey Witness, also known by the disputed personal name Neris Vale. Their original identity has been deliberately erased from public records. They must decide when exposing a truth is worth the danger to those it protects."
+            },
+            {
+              "type": "paragraph",
+              "text": "Visual identity: charcoal travelling layers, teal glass, a half-mask with no faction insignia, practical concealed tools. Ascension idea: multiple misleading silhouettes resolve into one deliberate presence."
+            }
+          ]
+        },
+        {
+          "heading": "Society and conflict",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Crossing Guides escort travellers. The Unnamed keep confidential records and verify consent. The Lanternless are radical cells seeking to erase every imposed debt, even at the cost of history."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Astral Order sees concealment as a threat to shared understanding. The Veil has helped Dominion refugees and Hollow defectors. Covenant oath brokers frequently seek its courier services while distrusting anonymous parties."
+            }
+          ]
+        },
+        {
+          "heading": "Existing cards",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Veil Stalker: a route guardian trained to move beyond observation until action is required.",
+                "Veil Snare: a concealed defensive mark that responds to an intruder’s arrival."
+              ]
+            }
+          ]
+        }
+      ],
+      "portraitUrl": "https://cdn.jsdelivr.net/gh/chrissob94/eidryth-web-assets@main/factions/the-veil.webp",
+      "portraitPath": "factions/the-veil.webp"
+    }
+  ]
+}
